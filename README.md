@@ -29,11 +29,15 @@ Small language models, RL for LLMs (RLHF, DPO, GRPO), pretraining & post-trainin
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,aws,docker,linux,git,vscode&theme=dark&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,aws,docker,linux,git&theme=dark&perline=6" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/ClearML-1E1E2E?style=flat-square" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
