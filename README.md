@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=620&height=50&lines=Hi%2C+I'm+Victor+%F0%9F%91%8B;Data+Scientist+%40+Dharma+AI;Fine-tuning+small+language+models;Exploring+RL+for+LLMs;Making+big+models+small+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=620&height=50&lines=Hi%2C+I'm+Victor+%F0%9F%91%8B;Data+Scientist;Fine-tuning+small+language+models;Exploring+RL+for+LLMs;Making+big+models+small+%E2%9A%A1" alt="Typing SVG" />
 
 📍 Brazil &nbsp;·&nbsp; 🎓 BSc in Data Science & AI
 
